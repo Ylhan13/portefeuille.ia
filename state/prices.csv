@@ -238,3 +238,9 @@ horodatage_releve_utc,session,usage,symbole,place,devise,prix,horodatage_cours_u
 2026-11-30T08:17:50Z,2026-11-30-matin,valorisation,VIE.PA,EUROPE,EUR,35.110000,2026-11-30T08:16:25Z,,"Boursorama (Euronext Paris, temps reel)",https://www.boursorama.com/cours/1rPVIE/
 2026-11-30T08:17:50Z,2026-11-30-matin,valorisation,TTE.PA,EUROPE,EUR,79.020000,2026-11-30T08:16:41Z,,"Boursorama (Euronext Paris, temps reel)",https://www.boursorama.com/cours/1rPTTE/
 2026-11-30T08:17:50Z,2026-11-30-matin,benchmark,EUNL.DE,EUROPE,EUR,128.500000,2026-11-30T08:16:59Z,,Tradegate (temps reel),https://www.tradegatebsx.com/orderbuch.php?isin=IE00B4L5Y983
+2026-11-30T20:40:17Z,2026-11-30-soir,valorisation,SAN.PA,EUROPE,EUR,97.950000,2026-11-30T16:37:36Z,,"Boursorama (Euronext Paris, cloture)",https://www.boursorama.com/cours/1rPSAN/
+2026-11-30T20:40:17Z,2026-11-30-soir,valorisation,BN.PA,EUROPE,EUR,67.660000,2026-11-30T16:35:09Z,,"Boursorama (Euronext Paris, cloture)",https://www.boursorama.com/cours/1rPBN/
+2026-11-30T20:40:17Z,2026-11-30-soir,valorisation,EUNL.DE,EUROPE,EUR,128.700000,2026-11-30T16:36:01Z,,"Boursorama (XETRA, differe, cloture)",https://www.boursorama.com/bourse/trackers/cours/1zEUNL/
+2026-11-30T20:40:17Z,2026-11-30-soir,valorisation,VIE.PA,EUROPE,EUR,35.100000,2026-11-30T16:35:25Z,,"Boursorama (Euronext Paris, cloture)",https://www.boursorama.com/cours/1rPVIE/
+2026-11-30T20:40:17Z,2026-11-30-soir,valorisation,TTE.PA,EUROPE,EUR,79.140000,2026-11-30T16:35:08Z,,"Boursorama (Euronext Paris, cloture)",https://www.boursorama.com/cours/1rPTTE/
+2026-11-30T20:40:17Z,2026-11-30-soir,benchmark,EUNL.DE,EUROPE,EUR,128.700000,2026-11-30T16:36:01Z,,"Boursorama (XETRA, differe, cloture)",https://www.boursorama.com/bourse/trackers/cours/1zEUNL/
